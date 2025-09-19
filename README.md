@@ -98,7 +98,7 @@ foreach($excluded as $network) {
 
 **Exclude Subnet from Network:**
 ```php
-$excluded = Network::parse('192.0.0.0/8')->exclude(new Network('192.168.1.0/24'));
+$excluded = Network::parse('192.0.0.0/8')->exclude('192.168.1.0/24');
 foreach($excluded as $network) {
 	echo (string)$network . '<br>';
 }
